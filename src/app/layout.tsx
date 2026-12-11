@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
+import { BackgroundMusic } from "@/components/BackgroundMusic";
 import { Greeting } from "@/components/Greeting";
 import "./globals.css";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         {children}
         <Greeting />
+        <BackgroundMusic />
       </body>
     </html>
   );
