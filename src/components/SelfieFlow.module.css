@@ -246,13 +246,6 @@
   text-align: center;
 }
 
-.skip {
-  font-size: 14px;
-  color: var(--snow-dim);
-  text-underline-offset: 4px;
-  text-decoration-color: var(--line);
-}
-
 @keyframes settle {
   from {
     transform: scale(1.08);

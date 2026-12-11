@@ -234,10 +234,6 @@ export function SelfieFlow() {
           {photo ? "Escribe tu nombre y tu mensaje para continuar." : "Primero, tu foto."}
         </p>
       ) : null}
-
-      <Link className={styles.skip} href="/arbol">
-        Solo quiero ver el árbol
-      </Link>
     </form>
   );
 }
